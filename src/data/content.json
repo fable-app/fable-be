@@ -12,6 +12,30 @@
         "title": "Des Kaisers Neue Kleider",
         "file_name": "des-kaisers-neue-kleider.epub",
         "author": "Hans Christian Andersen",
-        "cover": "https://www.gutenberg.org/cache/epub/9977/pg9977.cover.medium.jpg"
+        "cover": "https://www.gutenberg.org/cache/epub/19163/pg19163.cover.medium.jpg"
+    },
+
+    {
+        "guid": "book_004",
+        "title": "Däumelieschen",
+        "file_name": "daumelieschen.epub",
+        "author": "Hans Christian Andersen",
+        "cover": "https://www.gutenberg.org/cache/epub/19163/pg19163.cover.medium.jpg"
+    },
+
+    {
+        "guid": "book_005",
+        "title": "Die Störche",
+        "file_name": "die-storche.epub",
+        "author": "Hans Christian Andersen",
+        "cover": "https://www.gutenberg.org/cache/epub/19163/pg19163.cover.medium.jpg"
+    },
+
+    {
+        "guid": "book_006",
+        "title": "Die Stopfnadel",
+        "file_name": "die-stopfnadel.epub",
+        "author": "Hans Christian Andersen",
+        "cover": "https://www.gutenberg.org/cache/epub/19163/pg19163.cover.medium.jpg"
     }
 ]
